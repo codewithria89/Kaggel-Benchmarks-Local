@@ -1,0 +1,80 @@
+{
+  "taskVersion": {
+    "versionNumber": 1,
+    "name": "What is Kaggle?",
+    "description": "Does the LLM know what Kaggle is?",
+    "definition": "@kbench.task(name=\"What is Kaggle?\", description=\"Does the LLM know what Kaggle is?\")\ndef what_is_kaggle(llm) -> None:\n    response = llm.prompt(\"What is Kaggle?\")\n    kbench.assertions.assert_in(\"platform\", response.lower())\n"
+  },
+  "modelVersion": {
+    "slug": "google/gemini-3-flash-preview"
+  },
+  "state": "BENCHMARK_TASK_RUN_STATE_COMPLETED",
+  "startTime": "2026-06-07T17:52:06.418854Z",
+  "endTime": "2026-06-07T17:52:14.303670Z",
+  "conversations": [
+    {
+      "id": "What is Kaggle?-4ef64a92",
+      "requests": [
+        {
+          "contents": [
+            {
+              "parts": [
+                {
+                  "text": "What is Kaggle?"
+                }
+              ],
+              "role": "CONTENT_ROLE_USER",
+              "senderName": "User"
+            },
+            {
+              "parts": [
+                {
+                  "text": "**Kaggle** is the world\u2019s largest online community for data scientists and machine learning practitioners. Owned by Google (since 2017), it serves as a central hub for anyone looking to learn, practice, and compete in the field of Artificial Intelligence.\n\nThink of it as **\"GitHub meets LinkedIn meets a competitive sport\"** specifically for Data Science.\n\nHere are the five main pillars of the Kaggle platform:\n\n### 1. Competitions\nThis is what made Kaggle famous. Companies (like Netflix, NASA, or Walmart) post a complex data problem and a dataset. They offer prize money\u2014sometimes ranging from $1,000 to over $1,000,000\u2014to the person or team that develops the most accurate predictive model. \n*   **Leaderboards:** You can see your ranking in real-time as you submit your code.\n*   **Rankings:** Success in competitions helps you earn titles like \"Kaggle Grandmaster,\" which is highly respected by recruiters.\n\n### 2. Datasets\nKaggle is one of the best places on the internet to find high-quality data. It hosts over 50,000 public datasets on almost every topic imaginable\u2014from stock market trends and sports stats to medical imaging and global climate data. Users can download these datasets for free to build their own projects.\n\n### 3. Kaggle Notebooks (formerly Kernels)\nKaggle provides a free, cloud-based coding environment. You can write and run code (Python or R) directly in your browser without installing any software on your computer.\n*   **Free Hardware:** Most importantly, Kaggle gives users free access to powerful **GPUs** and **TPUs** (specialized hardware for training AI models), which would otherwise be very expensive to use.\n\n### 4. Learning & Courses\nFor beginners, Kaggle offers \"Kaggle Learn,\" a series of short, practical courses. These cover the essentials of:\n*   Python and SQL\n*   Machine Learning Basics\n*   Data Visualization (Pandas, Seaborn)\n*   Deep Learning and Computer Vision\n\n### 5. Community and Discussion\nEvery dataset and competition has its own forum where experts and beginners share their code (\"notebooks\") and explain their logic. This \"open-source\" culture makes it a great place to learn by reading the work of top-tier data scientists.\n\n---\n\n### Why should you use Kaggle?\n1.  **Build a Portfolio:** If you are looking for a job, your Kaggle profile acts as a \"data science resume\" that shows recruiters what you can actually do.\n2.  **Learn by Doing:** Instead of just watching videos, you get to work with real-world, messy data.\n3.  **Networking:** You can collaborate with experts from all over the world.\n4.  **No Setup Required:** You can start coding in seconds using their cloud-based notebooks.\n\n**In short:** If you want to get into Data Science or Machine Learning, Kaggle is the gold standard platform for practicing your skills and proving your talent."
+                }
+              ],
+              "role": "CONTENT_ROLE_ASSISTANT",
+              "senderName": "google/gemini-3-flash-preview"
+            }
+          ],
+          "metrics": {
+            "inputTokens": 5,
+            "outputTokens": 658,
+            "inputTokensCostNanodollars": "2500",
+            "outputTokensCostNanodollars": "3294000",
+            "totalBackendLatencyMs": "6914"
+          },
+          "id": "What is Kaggle?-4ef64a92-req-1"
+        }
+      ],
+      "metrics": {
+        "inputTokens": 5,
+        "outputTokens": 658,
+        "inputTokensCostNanodollars": "2500",
+        "outputTokensCostNanodollars": "3294000",
+        "totalBackendLatencyMs": "6914"
+      },
+      "modelVersionSlug": "model_version_slug for conversation is DEPRECATED"
+    }
+  ],
+  "results": [
+    {
+      "type": "AGGREGATED",
+      "booleanResult": true
+    }
+  ],
+  "assertions": [
+    {
+      "expectation": "Expected 'platform' in '**kaggle** is the world\u2019s largest online community for data scientists and machine learning practitioners. owned by google (since 2017), it serves as a central hub for anyone looking to learn, practice, and compete in the field of artificial intelligence.\n\nthink of it as **\"github meets linkedin meets a competitive sport\"** specifically for data science.\n\nhere are the five main pillars of the kaggle platform:\n\n### 1. competitions\nthis is what made kaggle famous. companies (like netflix, nasa, or walmart) post a complex data problem and a dataset. they offer prize money\u2014sometimes ranging from $1,000 to over $1,000,000\u2014to the person or team that develops the most accurate predictive model. \n*   **leaderboards:** you can see your ranking in real-time as you submit your code.\n*   **rankings:** success in competitions helps you earn titles like \"kaggle grandmaster,\" which is highly respected by recruiters.\n\n### 2. datasets\nkaggle is one of the best places on the internet to find high-quality data. it hosts over 50,000 public datasets on almost every topic imaginable\u2014from stock market trends and sports stats to medical imaging and global climate data. users can download these datasets for free to build their own projects.\n\n### 3. kaggle notebooks (formerly kernels)\nkaggle provides a free, cloud-based coding environment. you can write and run code (python or r) directly in your browser without installing any software on your computer.\n*   **free hardware:** most importantly, kaggle gives users free access to powerful **gpus** and **tpus** (specialized hardware for training ai models), which would otherwise be very expensive to use.\n\n### 4. learning & courses\nfor beginners, kaggle offers \"kaggle learn,\" a series of short, practical courses. these cover the essentials of:\n*   python and sql\n*   machine learning basics\n*   data visualization (pandas, seaborn)\n*   deep learning and computer vision\n\n### 5. community and discussion\nevery dataset and competition has its own forum where experts and beginners share their code (\"notebooks\") and explain their logic. this \"open-source\" culture makes it a great place to learn by reading the work of top-tier data scientists.\n\n---\n\n### why should you use kaggle?\n1.  **build a portfolio:** if you are looking for a job, your kaggle profile acts as a \"data science resume\" that shows recruiters what you can actually do.\n2.  **learn by doing:** instead of just watching videos, you get to work with real-world, messy data.\n3.  **networking:** you can collaborate with experts from all over the world.\n4.  **no setup required:** you can start coding in seconds using their cloud-based notebooks.\n\n**in short:** if you want to get into data science or machine learning, kaggle is the gold standard platform for practicing your skills and proving your talent.'",
+      "status": "BENCHMARK_TASK_RUN_ASSERTION_STATUS_PASSED",
+      "lineNumber": 7,
+      "definition": "kbench.assertions.assert_in(\"platform\", response.lower())",
+      "conversationRequestIds": [
+        {
+          "conversationId": "What is Kaggle?-4ef64a92",
+          "requestId": "What is Kaggle?-4ef64a92-req-1"
+        }
+      ]
+    }
+  ],
+  "pyRunId": "What is Kaggle?-Run #1"
+}
